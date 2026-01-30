@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page Wireframe - Azure Lagoon Resort</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Comic Sans MS', cursive;
+            background: #f5f5f5;
+            color: #333;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border: 2px solid #999;
+        }
+        h1 {
+            font-size: 28px;
+            margin-bottom: 30px;
+            text-align: center;
+            border-bottom: 3px solid #666;
+            padding-bottom: 15px;
+        }
+        .section {
+            margin: 40px 0;
+            padding: 30px;
+            border: 2px dashed #999;
+            position: relative;
+        }
+        .badge {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: #4CAF50;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+            z-index: 10;
+        }
+        .badge.new {
+            background: #FF9800;
+        }
+        .section-title {
+            font-size: 20px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        .grid {
+            display: grid;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .grid-2 {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        .grid-3 {
+            grid-template-columns: repeat(3, 1fr);
+        }
+        .grid-4 {
+            grid-template-columns: repeat(4, 1fr);
+        }
+        .box {
+            border: 2px solid #ccc;
+            padding: 20px;
+            background: #fafafa;
+            position: relative;
+        }
+        .image-placeholder {
+            background: #ddd;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            margin: 10px 0;
+            border: 1px solid #999;
+        }
+        .button {
+            display: inline-block;
+            padding: 12px 24px;
+            border: 2px solid #333;
+            background: #fff;
+            margin: 10px 5px;
+            cursor: pointer;
+        }
+        .text-content {
+            margin: 15px 0;
+            line-height: 1.6;
+        }
+        .stat-box {
+            text-align: center;
+            padding: 20px;
+            border: 2px solid #999;
+            background: #f9f9f9;
+        }
+        .stat-number {
+            font-size: 36px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .note {
+            background: #fffacd;
+            padding: 15px;
+            margin: 20px 0;
+            border-left: 4px solid #ffd700;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Home Page Redesign - Improved Information Architecture</h1>
+        
+        <div class="note">
+            <strong>Key Improvements:</strong>
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li>Enhanced hero with trust indicators (awards, reviews)</li>
+                <li>Added quick booking widget for faster conversions</li>
+                <li>Restructured content sections for better storytelling flow</li>
+                <li>Social proof section with guest testimonials</li>
+                <li>More prominent CTAs throughout the journey</li>
+            </ul>
+        </div>
+
+        <!-- REUSABLE: Header from src/components/layout/Header.tsx -->
+        <div class="section" style="position: relative;">
+            <span class="badge" title="src/components/layout/Header.tsx">[REUSE] Header</span>
+            <div class="section-title">Header Navigation</div>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div style="border: 2px solid #333; padding: 10px;">AZURE LAGOON Logo</div>
+                <div style="display: flex; gap: 20px;">
+                    <div>Villas</div>
+                    <div>Dining</div>
+                    <div>Experiences</div>
+                    <div>Spa</div>
+                    <div>Events</div>
+                    <div>Contact</div>
+                </div>
+                <div style="display: flex; gap: 10px; align-items: center;">
+                    <div style="border: 1px solid #999; padding: 5px;">EN | 한</div>
+                    <div class="button">BOOK NOW</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ENHANCED: Hero Section with Trust Indicators -->
+        <div class="section" style="position: relative;">
+            <span class="badge new" title="Enhanced version of src/components/sections/Hero.tsx">[NEW] Enhanced Hero</span>
+            <div class="section-title">Hero Section with Slideshow + Trust Indicators</div>
+            <div class="image-placeholder" style="height: 500px; position: relative;">
+                [Full-Screen Background Image - Overwater Villas at Sunset]
+                <div style="position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); display: flex; gap: 10px;">
+                    <div style="width: 40px; height: 3px; background: gold;"></div>
+                    <div style="width: 20px; height: 3px; background: #ccc;"></div>
+                    <div style="width: 20px; height: 3px; background: #ccc;"></div>
+                    <div style="width: 20px; height: 3px; background: #ccc;"></div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: -250px; position: relative; z-index: 2; color: white; text-shadow: 0 2px 10px rgba(0,0,0,0.5);">
+                <div style="font-size: 12px; letter-spacing: 3px; margin-bottom: 10px;">PRIVATE ISLAND PARADISE</div>
+                <h2 style="font-size: 48px; margin-bottom: 20px;">It began with <span style="font-style: italic; color: gold;">a dream</span></h2>
+                <p style="font-size: 18px; max-width: 600px; margin: 0 auto 30px;">Experience unparalleled luxury where pristine beaches meet world-class hospitality</p>
+                <div style="display: flex; gap: 15px; justify-content: center; margin-bottom: 40px;">
+                    <div class="button" style="background: gold; border-color: gold; font-weight: bold;">BOOK YOUR ESCAPE</div>
+                    <div class="button" style="color: white; border-color: white;">EXPLORE VILLAS</div>
+                </div>
+                <!-- NEW: Trust Indicators -->
+                <div style="display: flex; gap: 40px; justify-content: center; margin-top: 60px; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.3);">
+                    <div>⭐⭐⭐⭐⭐<br/><small>Forbes 5-Star</small></div>
+                    <div style="border-left: 1px solid rgba(255,255,255,0.3);"></div>
+                    <div>4.9/5.0<br/><small>2,847 Reviews</small></div>
+                    <div style="border-left: 1px solid rgba(255,255,255,0.3);"></div>
+                    <div>47<br/><small>Private Villas</small></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- NEW: Quick Booking Widget (Sticky on Scroll) -->
+        <div class="section" style="position: relative;">
+            <span class="badge new" title="To be created at src/components/sections/QuickBooking.tsx">[NEW] QuickBooking Widget</span>
+            <div class="section-title">Quick Booking Widget (Becomes Sticky Below Hero)</div>
+            <div style="background: white; border: 2px solid gold; padding: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+                <div class="grid grid-4" style="grid-template-columns: 2fr 2fr 2fr 1fr;">
+                    <div class="box">
+                        <strong>Check In</strong><br/>
+                        <div style="margin-top: 10px; padding: 8px; border: 1px solid #ccc;">Select date ▼</div>
+                    </div>
+                    <div class="box">
+                        <strong>Check Out</strong><br/>
+                        <div style="margin-top: 10px; padding: 8px; border: 1px solid #ccc;">Select date ▼</div>
+                    </div>
+                    <div class="box">
+                        <strong>Guests</strong><br/>
+                        <div style="margin-top: 10px; padding: 8px; border: 1px solid #ccc;">2 Adults ▼</div>
+                    </div>
+                    <div class="box" style="display: flex; align-items: flex-end;">
+                        <div class="button" style="width: 100%; text-align: center; background: gold; border-color: gold; font-weight: bold;">CHECK<br/>AVAILABILITY</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- REUSABLE: Introduction Section -->
+        <div class="section" style="position: relative;">
+            <span class="badge" title="src/components/sections/Introduction.tsx">[REUSE] Introduction</span>
+            <div class="section-title">Brand Story Introduction</div>
+            <div class="grid grid-2">
+                <div>
+                    <div class="image-placeholder">[Luxury Villa Exterior]</div>
+                </div>
+                <div style="display: flex; flex-direction: column; justify-content: center; padding: 20px;">
+                    <div style="color: gold; font-size: 12px; letter-spacing: 2px; margin-bottom: 10px;">OUR STORY</div>
+                    <h3 style="font-size: 32px; margin-bottom: 20px;">Where <span style="font-style: italic; color: gold;">luxury</span> meets paradise</h3>
+                    <p class="text-content">Nestled in the heart of the Maldives, Azure Lagoon represents the pinnacle of island luxury. Our vision was to create a sanctuary where every detail speaks of elegance and every moment becomes a cherished memory.</p>
+                    <p class="text-content">From the moment you arrive by seaplane, you'll discover a world where pristine beaches, crystal-clear waters, and unparalleled service combine to create the ultimate escape.</p>
+                    <div class="button" style="margin-top: 20px;">DISCOVER OUR STORY</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- NEW: Stats/Impact Section -->
+        <div class="section" style="position: relative;">
+            <span class="badge new" title="To be created at src/components/sections/Stats.tsx">[NEW] Stats Section</span>
+            <div class="section-title">Impact Statistics</div>
+            <div class="grid grid-4">
+                <div class="stat-box">
+                    <div class="stat-number">1324m²</div>
+                    <div>Largest Villa</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">4</div>
+                    <div>Cuisine Types</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">150+</div>
+                    <div>Spa Treatments</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">24/7</div>
+                    <div>Butler Service</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ENHANCED: Villa Categories with Filter -->
+        <div class="section" style="position: relative;">
+            <span class="badge new" title="Enhanced version of src/components/sections/VillasPreview.tsx">[NEW] Enhanced Villas Preview</span>
+            <div class="section-title">Explore Our Villas (with Quick Filter)</div>
+            <div style="text-align: center; margin-bottom: 30px;">
+                <h3 style="font-size: 36px; margin-bottom: 15px;">Comfort <span style="font-style: italic; color: gold;">redefined</span></h3>
+                <p>Choose from 47 villas across 4 distinct categories</p>
+                <!-- NEW: Category Filter -->
+                <div style="margin-top: 25px; display: flex; gap: 10px; justify-content: center;">
+                    <div class="button" style="background: gold; border-color: gold;">All Villas</div>
+                    <div class="button">Residences</div>
+                    <div class="button">Family</div>
+                    <div class="button">Romantic</div>
+                    <div class="button">Ocean Pool</div>
+                </div>
+            </div>
+            <div class="grid grid-3">
+                <div class="box">
+                    <div class="image-placeholder">[Beach Pool Residence]</div>
+                    <div style="margin-top: 15px;">
+                        <div style="color: gold; font-size: 11px; letter-spacing: 2px;">RESIDENCE</div>
+                        <strong style="font-size: 18px; display: block; margin: 5px 0;">Beach Pool Residence</strong>
+                        <p style="margin: 10px 0; font-size: 14px;">581m² | 6 Guests | Private Beach</p>
+                        <div class="button" style="width: 100%; text-align: center; margin-top: 15px;">VIEW DETAILS</div>
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="image-placeholder">[Grand Water Villa]</div>
+                    <div style="margin-top: 15px;">
+                        <div style="color: gold; font-size: 11px; letter-spacing: 2px;">RESIDENCE</div>
+                        <strong style="font-size: 18px; display: block; margin: 5px 0;">Grand Water Villa</strong>
+                        <p style="margin: 10px 0; font-size: 14px;">425m² | 4 Guests | Overwater</p>
+                        <div class="button" style="width: 100%; text-align: center; margin-top: 15px;">VIEW DETAILS</div>
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="image-placeholder">[Family Beach Villa]</div>
+                    <div style="margin-top: 15px;">
+                        <div style="color: gold; font-size: 11px; letter-spacing: 2px;">FAMILY</div>
+                        <strong style="font-size: 18px; display: block; margin: 5px 0;">Family Beach Villa</strong>
+                        <p style="margin: 10px 0; font-size: 14px;">380m² | 6 Guests | Kids Club</p>
+                        <div class="button" style="width: 100%; text-align: center; margin-top: 15px;">VIEW DETAILS</div>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 30px;">
+                <div class="button" style="background: gold; border-color: gold; font-weight: bold;">VIEW ALL 47 VILLAS</div>
+            </div>
+        </section>
+
+        <!-- REUSABLE: Experience Section -->
+        <div class="section" style="position: relative;">
+            <span class="badge" title="src/components/sections/Experience.tsx">[REUSE] Experience</span>
+            <div class="section-title">Signature Experiences</div>
+            <div class="grid grid-2">
+                <div class="box">
+                    <div class="image-placeholder" style="height: 300px;">[Kids Club - Children Playing]</div>
+                    <div style="margin-top: 15px;">
+                        <strong style="font-size: 20px;">Kids Club</strong>
+                        <p class="text-content">Supervised activities and adventures for young explorers</p>
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="image-placeholder" style="height: 300px;">[Fine Dining Setup]</div>
+                    <div style="margin-top: 15px;">
+                        <strong style="font-size: 20px;">World-Class Dining</strong>
+                        <p class="text-content">Four distinct restaurants serving global cuisines</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ENHANCED: Activities Grid with Icons -->
+        <div class="section" style="position: relative;">
+            <span class="badge new" title="Enhanced version of src/components/sections/Activities.tsx">[NEW] Enhanced Activities</span>
+            <div class="section-title">Endless Exploration</div>
+            <div style="text-align: center; margin-bottom: 30px;">
+                <h3 style="font-size: 36px;">Unforgettable <span style="font-style: italic; color: gold;">adventures</span></h3>
+            </div>
+            <div class="grid grid-3" style="gap: 25px;">
+                <div class="box" style="text-align: center;">
+                    <div style="font-size: 48px; margin-bottom: 15px;">🏊</div>
+                    <strong style="font-size: 18px; display: block; margin-bottom: 10px;">Water Sports</strong>
+                    <p style="font-size: 14px;">Diving, snorkeling, kayaking, and more</p>
+                </div>
+                <div class="box" style="text-align: center;">
+                    <div style="font-size: 48px; margin-bottom: 15px;">🌅</div>
+                    <strong style="font-size: 18px; display: block; margin-bottom: 10px;">Sunset Cruises</strong>
+                    <p style="font-size: 14px;">Romantic dhoni excursions at golden hour</p>
+                </div>
+                <div class="box" style="text-align: center;">
+                    <div style="font-size: 48px; margin-bottom: 15px;">⛳</div>
+                    <strong style="font-size: 18px; display: block; margin-bottom: 10px;">Golf & Tennis</strong>
+                    <p style="font-size: 14px;">Championship facilities with ocean views</p>
+                </div>
+                <div class="box" style="text-align: center;">
+                    <div style="font-size: 48px; margin-bottom: 15px;">🐠</div>
+                    <strong style="font-size: 18px; display: block; margin-bottom: 10px;">Marine Discovery</strong>
+                    <p style="font-size: 14px;">Explore vibrant coral reefs and sea life</p>
+                </div>
+                <div class="box" style="text-align: center;">
+                    <div style="font-size: 48px; margin-bottom: 15px;">🧘</div>
+                    <strong style="font-size: 18px; display: block; margin-bottom: 10px;">Wellness & Yoga</strong>
+                    <p style="font-size: 14px;">Beachside meditation and fitness classes</p>
+                </div>
+                <div class="box" style="text-align: center;">
+                    <div style="font-size: 48px; margin-bottom: 15px;">🎣</div>
+                    <strong style="font-size: 18px; display: block; margin-bottom: 10px;">Island Excursions</strong>
+                    <p style="font-size: 14px;">Local culture and fishing experiences</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 30px;">
+                <div class="button" style="background: gold; border-color: gold; font-weight: bold;">EXPLORE ALL ACTIVITIES</div>
+            </div>
+        </div>
+
+        <!-- NEW: Testimonials Section -->
+        <div class="section" style="position: relative;">
+            <span class="badge new" title="To be created at src/components/sections/Testimonials.tsx">[NEW] Testimonials</span>
+            <div class="section-title">Guest Testimonials (Carousel)</div>
+            <div style="text-align: center; margin-bottom: 30px;">
+                <h3 style="font-size: 36px;">Words from our <span style="font-style: italic; color: gold;">guests</span></h3>
+            </div>
+            <div style="max-width: 800px; margin: 0 auto; padding: 40px; background: #f9f9f9; border-left: 4px solid gold;">
+                <p style="font-size: 20px; font-style: italic; margin-bottom: 20px; line-height: 1.8;">"Azure Lagoon exceeded every expectation. From the moment we arrived, the staff anticipated our every need. The villa was spectacular, and the dining experiences were world-class. This is truly paradise on Earth."</p>
+                <div style="display: flex; align-items: center; gap: 15px;">
+                    <div style="width: 60px; height: 60px; border-radius: 50%; background: #ddd; display: flex; align-items: center; justify-content: center;">[Photo]</div>
+                    <div>
+                        <strong>Sarah & Michael Thompson</strong><br/>
+                        <small style="color: #666;">Honeymoon, March 2024</small>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 25px; display: flex; gap: 10px; justify-content: center;">
+                    <div style="width: 40px; height: 3px; background: gold;"></div>
+                    <div style="width: 20px; height: 3px; background: #ccc;"></div>
+                    <div style="width: 20px; height: 3px; background: #ccc;"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- REUSABLE: Quote Section -->
+        <div class="section" style="position: relative;">
+            <span class="badge" title="src/components/sections/Quote.tsx">[REUSE] Quote</span>
+            <div class="section-title">Owner's Message</div>
+            <div style="text-align: center; padding: 60px 20px; background: linear-gradient(135deg, #1E3355 0%, #0F1C30 100%); color: white;">
+                <p style="font-size: 28px; font-style: italic; max-width: 700px; margin: 0 auto 25px; line-height: 1.6;">"Every detail at Azure Lagoon has been thoughtfully crafted to create moments that last a lifetime."</p>
+                <div style="color: gold;">— Founder & Visionary</div>
+            </div>
+        </div>
+
+        <!-- NEW: Instagram Feed -->
+        <div class="section" style="position: relative;">
+            <span class="badge new" title="To be created at src/components/sections/InstagramFeed.tsx">[NEW] Instagram Feed</span>
+            <div class="section-title">Follow Our Journey #AzureLagoon</div>
+            <div class="grid grid-4" style="gap: 15px;">
+                <div class="image-placeholder" style="height: 200px;">[Instagram Post 1]</div>
+                <div class="image-placeholder" style="height: 200px;">[Instagram Post 2]</div>
+                <div class="image-placeholder" style="height: 200px;">[Instagram Post 3]</div>
+                <div class="image-placeholder" style="height: 200px;">[Instagram Post 4]</div>
+            </div>
+            <div style="text-align: center; margin-top: 20px;">
+                <div class="button">FOLLOW US @AZURELAGOON</div>
+            </div>
+        </div>
+
+        <!-- NEW: Newsletter Signup -->
+        <div class="section" style="position: relative;">
+            <span class="badge new" title="To be created at src/components/sections/Newsletter.tsx">[NEW] Newsletter</span>
+            <div class="section-title">Stay Connected</div>
+            <div style="background: linear-gradient(135deg, #1A9898 0%, #147878 100%); padding: 50px; text-align: center; color: white;">
+                <h3 style="font-size: 32px; margin-bottom: 15px;">Exclusive Offers & Updates</h3>
+                <p style="margin-bottom: 25px;">Subscribe to receive special offers, news, and inspiration from Azure Lagoon</p>
+                <div style="max-width: 500px; margin: 0 auto; display: flex; gap: 10px;">
+                    <input type="email" placeholder="Enter your email" style="flex: 1; padding: 15px; border: none; font-size: 16px;" />
+                    <div class="button" style="background: gold; border-color: gold; color: #333; font-weight: bold;">SUBSCRIBE</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- REUSABLE: Footer -->
+        <div class="section" style="position: relative;">
+            <span class="badge" title="src/components/layout/Footer.tsx">[REUSE] Footer</span>
+            <div class="section-title">Footer Navigation & Contact</div>
+            <div class="grid grid-4">
+                <div>
+                    <strong>EXPLORE</strong>
+                    <ul style="list-style: none; margin-top: 15px; line-height: 2;">
+                        <li>Villas</li>
+                        <li>Dining</li>
+                        <li>Spa</li>
+                        <li>Experiences</li>
+                    </ul>
+                </div>
+                <div>
+                    <strong>DISCOVER</strong>
+                    <ul style="list-style: none; margin-top: 15px; line-height: 2;">
+                        <li>About</li>
+                        <li>Sustainability</li>
+                        <li>Careers</li>
+                        <li>Press</li>
+                    </ul>
+                </div>
+                <div>
+                    <strong>CONNECT</strong>
+                    <ul style="list-style: none; margin-top: 15px; line-height: 2;">
+                        <li>Contact</li>
+                        <li>Book Now</li>
+                        <li>Gift Cards</li>
+                        <li>Newsletter</li>
+                    </ul>
+                </div>
+                <div>
+                    <strong>CONTACT</strong>
+                    <div style="margin-top: 15px; line-height: 2;">
+                        <div>📍 North Malé Atoll, Maldives</div>
+                        <div>📞 +960 123 4567</div>
+                        <div>✉️ reservations@azurelagoon.com</div>
+                    </div>
+                </div>
+            </div>
+            <div style="margin-top: 30px; padding-top: 20px; border-top: 2px solid #ccc; text-align: center;">
+                <div>© 2024 Azure Lagoon Resort. All rights reserved.</div>
+                <div style="margin-top: 10px; display: flex; gap: 20px; justify-content: center;">
+                    <div>Instagram</div>
+                    <div>Facebook</div>
+                    <div>YouTube</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

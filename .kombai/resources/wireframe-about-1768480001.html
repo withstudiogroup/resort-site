@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Page Wireframe - Azure Lagoon Resort</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Comic Sans MS', cursive; background: #f5f5f5; color: #333; padding: 20px; }
+        .container { max-width: 1200px; margin: 0 auto; background: white; padding: 40px; border: 2px solid #999; }
+        h1 { font-size: 28px; margin-bottom: 30px; text-align: center; border-bottom: 3px solid #666; padding-bottom: 15px; }
+        .section { margin: 40px 0; padding: 30px; border: 2px dashed #999; position: relative; }
+        .badge { position: absolute; top: -8px; right: -8px; background: #4CAF50; color: white; padding: 4px 8px; border-radius: 4px; font-size: 11px; font-family: Arial, sans-serif; font-weight: bold; z-index: 10; }
+        .badge.new { background: #FF9800; }
+        .section-title { font-size: 20px; margin-bottom: 15px; font-weight: bold; }
+        .grid { display: grid; gap: 20px; margin: 20px 0; }
+        .grid-2 { grid-template-columns: repeat(2, 1fr); }
+        .grid-3 { grid-template-columns: repeat(3, 1fr); }
+        .box { border: 2px solid #ccc; padding: 20px; background: #fafafa; position: relative; }
+        .image-placeholder { background: #ddd; height: 200px; display: flex; align-items: center; justify-content: center; color: #666; margin: 10px 0; border: 1px solid #999; }
+        .button { display: inline-block; padding: 12px 24px; border: 2px solid #333; background: #fff; margin: 10px 5px; cursor: pointer; }
+        .note { background: #fffacd; padding: 15px; margin: 20px 0; border-left: 4px solid #ffd700; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>About Page Redesign - Enhanced Storytelling</h1>
+        
+        <div class="note">
+            <strong>Key Improvements:</strong>
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li>Video background hero for immersive brand storytelling</li>
+                <li>Timeline component showing resort milestones and evolution</li>
+                <li>Interactive team member profiles with specialties</li>
+                <li>Impact metrics highlighting sustainability efforts</li>
+                <li>Awards showcase with category filters</li>
+            </ul>
+        </div>
+
+        <!-- REUSABLE: Header -->
+        <div class="section" style="position: relative;">
+            <span class="badge">[REUSE] Header</span>
+            <div class="section-title">Header Navigation</div>
+            <div>[Same header as home page]</div>
+        </div>
+
+        <!-- ENHANCED: Hero with Video Background -->
+        <div class="section" style="position: relative;">
+            <span class="badge new">[NEW] Video Hero</span>
+            <div class="section-title">Hero Section with Video Background</div>
+            <div class="image-placeholder" style="height: 500px; background: linear-gradient(45deg, #0F1C30 0%, #1E3355 100%); color: white; position: relative;">
+                [VIDEO BACKGROUND: Drone footage of resort]
+                <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; width: 100%;">
+                    <div style="font-size: 12px; letter-spacing: 3px; margin-bottom: 10px;">OUR STORY</div>
+                    <h2 style="font-size: 56px; margin-bottom: 20px;">It began with <span style="font-style: italic; color: gold;">a dream</span></h2>
+                    <p style="font-size: 18px; max-width: 600px; margin: 0 auto;">A vision to create the most extraordinary island sanctuary in the Maldives</p>
+                </div>
+                <div style="position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%);">
+                    <div>▼ Scroll to discover</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- NEW: Mission & Values with Icons -->
+        <div class="section" style="position: relative;">
+            <span class="badge new">[NEW] Mission Values</span>
+            <div class="section-title">Our Mission & Core Values</div>
+            <div style="text-align: center; margin-bottom: 40px;">
+                <h3 style="font-size: 36px; margin-bottom: 15px;">Values that <span style="font-style: italic; color: gold;">guide us</span></h3>
+            </div>
+            <div class="grid grid-3">
+                <div class="box" style="text-align: center;">
+                    <div style="font-size: 48px; margin-bottom: 15px;">🌟</div>
+                    <strong style="font-size: 20px; display: block; margin-bottom: 10px;">Excellence</strong>
+                    <p>Uncompromising standards in every detail</p>
+                </div>
+                <div class="box" style="text-align: center;">
+                    <div style="font-size: 48px; margin-bottom: 15px;">🌿</div>
+                    <strong style="font-size: 20px; display: block; margin-bottom: 10px;">Sustainability</strong>
+                    <p>Protecting paradise for generations</p>
+                </div>
+                <div class="box" style="text-align: center;">
+                    <div style="font-size: 48px; margin-bottom: 15px;">❤️</div>
+                    <strong style="font-size: 20px; display: block; margin-bottom: 10px;">Authenticity</strong>
+                    <p>Genuine Maldivian hospitality</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- REUSABLE: Story Section -->
+        <div class="section" style="position: relative;">
+            <span class="badge">[REUSE] AboutStory</span>
+            <div class="section-title">Brand Story with Parallax Images</div>
+            <div class="grid grid-2">
+                <div class="image-placeholder" style="height: 400px;">[Founder with resort backdrop]</div>
+                <div style="padding: 40px;">
+                    <h3 style="font-size: 32px; margin-bottom: 20px;">A <span style="font-style: italic; color: gold;">passion</span> for perfection</h3>
+                    <p style="margin-bottom: 15px; line-height: 1.8;">Our founder's vision began over a decade ago with a simple yet profound dream: to create an island retreat that would redefine luxury hospitality in the Maldives.</p>
+                    <p style="line-height: 1.8;">Every villa, every restaurant, every experience has been carefully designed to offer guests an unparalleled journey into paradise.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- NEW: Timeline Component -->
+        <div class="section" style="position: relative;">
+            <span class="badge new">[NEW] Timeline</span>
+            <div class="section-title">Our Journey (Interactive Timeline)</div>
+            <div style="text-align: center; margin-bottom: 40px;">
+                <h3 style="font-size: 36px;">Evolution of <span style="font-style: italic; color: gold;">Excellence</span></h3>
+            </div>
+            <div style="position: relative; padding: 40px 0;">
+                <div style="position: absolute; left: 50%; width: 2px; height: 100%; background: gold; transform: translateX(-50%);"></div>
+                
+                <div style="display: flex; align-items: center; margin: 40px 0;">
+                    <div style="flex: 1; text-align: right; padding-right: 40px;">
+                        <strong style="font-size: 24px; color: gold;">2015</strong>
+                        <h4 style="font-size: 18px; margin: 10px 0;">The Dream Begins</h4>
+                        <p>Groundbreaking ceremony and vision announcement</p>
+                    </div>
+                    <div style="width: 20px; height: 20px; background: gold; border-radius: 50%; position: relative; z-index: 2;"></div>
+                    <div style="flex: 1; padding-left: 40px;">
+                        <div class="image-placeholder" style="height: 150px;">[Construction photo]</div>
+                    </div>
+                </div>
+
+                <div style="display: flex; align-items: center; margin: 40px 0; flex-direction: row-reverse;">
+                    <div style="flex: 1; text-align: left; padding-left: 40px;">
+                        <strong style="font-size: 24px; color: gold;">2018</strong>
+                        <h4 style="font-size: 18px; margin: 10px 0;">Grand Opening</h4>
+                        <p>First 30 villas welcome inaugural guests</p>
+                    </div>
+                    <div style="width: 20px; height: 20px; background: gold; border-radius: 50%; position: relative; z-index: 2;"></div>
+                    <div style="flex: 1; padding-right: 40px;">
+                        <div class="image-placeholder" style="height: 150px;">[Opening ceremony]</div>
+                    </div>
+                </div>
+
+                <div style="display: flex; align-items: center; margin: 40px 0;">
+                    <div style="flex: 1; text-align: right; padding-right: 40px;">
+                        <strong style="font-size: 24px; color: gold;">2021</strong>
+                        <h4 style="font-size: 18px; margin: 10px 0;">Forbes Five-Star</h4>
+                        <p>Recognized among world's finest resorts</p>
+                    </div>
+                    <div style="width: 20px; height: 20px; background: gold; border-radius: 50%; position: relative; z-index: 2;"></div>
+                    <div style="flex: 1; padding-left: 40px;">
+                        <div class="image-placeholder" style="height: 150px;">[Award ceremony]</div>
+                    </div>
+                </div>
+
+                <div style="display: flex; align-items: center; margin: 40px 0; flex-direction: row-reverse;">
+                    <div style="flex: 1; text-align: left; padding-left: 40px;">
+                        <strong style="font-size: 24px; color: gold;">2024</strong>
+                        <h4 style="font-size: 18px; margin: 10px 0;">Expansion Complete</h4>
+                        <p>47 villas and new spa facilities</p>
+                    </div>
+                    <div style="width: 20px; height: 20px; background: gold; border-radius: 50%; position: relative; z-index: 2;"></div>
+                    <div style="flex: 1; padding-right: 40px;">
+                        <div class="image-placeholder" style="height: 150px;">[Current resort aerial]</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ENHANCED: Team Section with Filters -->
+        <div class="section" style="position: relative;">
+            <span class="badge new">[NEW] Enhanced Team</span>
+            <div class="section-title">Meet Our Team (Filterable by Department)</div>
+            <div style="text-align: center; margin-bottom: 30px;">
+                <h3 style="font-size: 36px; margin-bottom: 20px;">The faces behind your <span style="font-style: italic; color: gold;">experience</span></h3>
+                <div style="display: flex; gap: 10px; justify-content: center; margin-top: 20px;">
+                    <div class="button" style="background: gold; border-color: gold;">All</div>
+                    <div class="button">Leadership</div>
+                    <div class="button">Culinary</div>
+                    <div class="button">Spa</div>
+                    <div class="button">Activities</div>
+                </div>
+            </div>
+            <div class="grid grid-3">
+                <div class="box" style="text-align: center;">
+                    <div class="image-placeholder" style="height: 250px; border-radius: 50%; margin: 0 auto 20px;">[Headshot]</div>
+                    <strong style="font-size: 18px; display: block;">Sarah Anderson</strong>
+                    <div style="color: gold; font-size: 12px; margin: 5px 0;">GENERAL MANAGER</div>
+                    <p style="font-size: 14px; margin-top: 10px;">20+ years in luxury hospitality</p>
+                    <div style="margin-top: 15px; display: flex; gap: 10px; justify-content: center;">
+                        <div style="width: 30px; height: 30px; border: 1px solid #999; border-radius: 50%; display: flex; align-items: center; justify-content: center;">in</div>
+                    </div>
+                </div>
+                <div class="box" style="text-align: center;">
+                    <div class="image-placeholder" style="height: 250px; border-radius: 50%; margin: 0 auto 20px;">[Headshot]</div>
+                    <strong style="font-size: 18px; display: block;">Chef Marco Rossi</strong>
+                    <div style="color: gold; font-size: 12px; margin: 5px 0;">EXECUTIVE CHEF</div>
+                    <p style="font-size: 14px; margin-top: 10px;">Michelin-starred background</p>
+                    <div style="margin-top: 15px; display: flex; gap: 10px; justify-content: center;">
+                        <div style="width: 30px; height: 30px; border: 1px solid #999; border-radius: 50%; display: flex; align-items: center; justify-content: center;">in</div>
+                    </div>
+                </div>
+                <div class="box" style="text-align: center;">
+                    <div class="image-placeholder" style="height: 250px; border-radius: 50%; margin: 0 auto 20px;">[Headshot]</div>
+                    <strong style="font-size: 18px; display: block;">Dr. Aisha Rahman</strong>
+                    <div style="color: gold; font-size: 12px; margin: 5px 0;">SPA DIRECTOR</div>
+                    <p style="font-size: 14px; margin-top: 10px;">Holistic wellness expert</p>
+                    <div style="margin-top: 15px; display: flex; gap: 10px; justify-content: center;">
+                        <div style="width: 30px; height: 30px; border: 1px solid #999; border-radius: 50%; display: flex; align-items: center; justify-content: center;">in</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ENHANCED: Awards with Filters -->
+        <div class="section" style="position: relative;">
+            <span class="badge new">[NEW] Enhanced Awards</span>
+            <div class="section-title">Awards & Recognition (Filterable)</div>
+            <div style="text-align: center; margin-bottom: 30px;">
+                <h3 style="font-size: 36px;">Awards & <span style="font-style: italic; color: gold;">Accolades</span></h3>
+                <div style="display: flex; gap: 10px; justify-content: center; margin-top: 20px;">
+                    <div class="button" style="background: gold; border-color: gold;">All Years</div>
+                    <div class="button">2024</div>
+                    <div class="button">2023</div>
+                    <div class="button">2022</div>
+                </div>
+            </div>
+            <div class="grid grid-3">
+                <div class="box" style="text-align: center; padding: 30px;">
+                    <div style="font-size: 48px; margin-bottom: 15px;">🏆</div>
+                    <strong style="font-size: 16px; display: block; margin-bottom: 10px;">Forbes Travel Guide</strong>
+                    <div style="color: gold; margin: 10px 0;">★★★★★</div>
+                    <small>Five-Star Rating 2024</small>
+                </div>
+                <div class="box" style="text-align: center; padding: 30px;">
+                    <div style="font-size: 48px; margin-bottom: 15px;">🏆</div>
+                    <strong style="font-size: 16px; display: block; margin-bottom: 10px;">World Travel Awards</strong>
+                    <div style="color: gold; margin: 10px 0;">Winner</div>
+                    <small>Indian Ocean's Leading Resort 2024</small>
+                </div>
+                <div class="box" style="text-align: center; padding: 30px;">
+                    <div style="font-size: 48px; margin-bottom: 15px;">🏆</div>
+                    <strong style="font-size: 16px; display: block; margin-bottom: 10px;">Condé Nast Traveler</strong>
+                    <div style="color: gold; margin: 10px 0;">Gold List</div>
+                    <small>Top 10 Resorts in Asia 2024</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- NEW: Sustainability Impact -->
+        <div class="section" style="position: relative;">
+            <span class="badge new">[NEW] Sustainability</span>
+            <div class="section-title">Our Commitment to Paradise</div>
+            <div style="background: linear-gradient(135deg, #1A9898 0%, #147878 100%); padding: 50px; color: white; text-align: center;">
+                <h3 style="font-size: 36px; margin-bottom: 40px;">Protecting <span style="font-style: italic; color: gold;">Paradise</span></h3>
+                <div class="grid grid-3" style="gap: 40px;">
+                    <div>
+                        <div style="font-size: 48px; font-weight: bold; color: gold; margin-bottom: 10px;">100%</div>
+                        <div>Renewable Energy Powered</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 48px; font-weight: bold; color: gold; margin-bottom: 10px;">500+</div>
+                        <div>Coral Fragments Replanted</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 48px; font-weight: bold; color: gold; margin-bottom: 10px;">Zero</div>
+                        <div>Single-Use Plastics</div>
+                    </div>
+                </div>
+                <div class="button" style="margin-top: 40px; background: white; color: #147878; border-color: white;">LEARN MORE ABOUT OUR INITIATIVES</div>
+            </div>
+        </div>
+
+        <!-- REUSABLE: Footer -->
+        <div class="section" style="position: relative;">
+            <span class="badge">[REUSE] Footer</span>
+            <div class="section-title">Footer</div>
+            <div>[Same footer as home page]</div>
+        </div>
+
+    </div>
+</body>
+</html>
